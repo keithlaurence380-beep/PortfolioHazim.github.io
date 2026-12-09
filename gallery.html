@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Muhammad Hazim Bin Ramlee, Diploma in Information Management student at UiTM Sarawak. Faculty of Information Science.">
+<meta name="theme-color" content="#171B36">
+
+<title>Gallery | Muhammad Hazim bin Ramlee</title>
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23171B36'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='32' font-weight='700' text-anchor='middle' fill='%23A7A9B4'%3EHR%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,500;1,600&display=swap" rel="stylesheet">
+
+<script>document.documentElement.classList.add('js');</script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- NAVIGATION BAR -->
+
+<header id="top">
+    <div class="clock-bar">Kuala Lumpur: <time id="klClock">loading...</time></div>
+    <div class="container">
+        <nav aria-label="Main navigation">
+
+            <a href="index.html" class="logo" aria-label="Muhammad Hazim Bin Ramlee, home">
+                <span class="logo-mark">HR</span>
+                <span>Muhammad Hazim Bin Ramlee</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="achievements.html">Achievements</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="gallery.html" class="active" aria-current="page">Gallery</a></li>
+                <li><a href="contact.html" class="contact-nav">Contact</a></li>
+            </ul>
+
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+
+<section id="gallery" class="page active">
+
+    <div class="container">
+
+        <div class="gallery-header">
+            <div>
+                <div class="section-tag reveal">05 / My collection</div>
+                <h2 class="section-title reveal">My <em>gallery.</em></h2>
+                <p class="section-intro reveal">
+                    A glimpse into my memories, experiences and moments worth
+                    capturing.
+                </p>
+            </div>
+
+            <div class="gallery-controls">
+                <button type="button" id="prevBtn" aria-label="Previous pictures">←</button>
+                <button type="button" id="nextBtn" aria-label="Next pictures">→</button>
+            </div>
+        </div>
+
+        <!-- Put gallery1.jpg ... gallery6.jpg next to this file -->
+
+        <div class="gallery-track" id="galleryTrack" tabindex="0" aria-label="Photo gallery, scroll horizontally">
+
+            <button type="button" class="gallery-item" aria-label="View photo 1">
+                <div class="photo"><span class="ph-num" aria-hidden="true">01</span><img src="Photo Hazims 1.jpg" alt="Gallery photo 1" loading="lazy"></div>
+            </button>
+
+            <button type="button" class="gallery-item" aria-label="View photo 2">
+                <div class="photo"><span class="ph-num" aria-hidden="true">02</span><img src="Photo Hazims 2.jpg" alt="Gallery photo 2" loading="lazy"></div>
+            </button>
+
+            <button type="button" class="gallery-item" aria-label="View photo 3">
+                <div class="photo"><span class="ph-num" aria-hidden="true">03</span><img src="Photo Hazims 3.jpg" alt="Gallery photo 3" loading="lazy"></div>
+            </button>
+
+            <button type="button" class="gallery-item" aria-label="View photo 4">
+                <div class="photo"><span class="ph-num" aria-hidden="true">04</span><img src="Photo Hazims 4.jpg" alt="Gallery photo 4" loading="lazy"></div>
+            </button>
+
+            <button type="button" class="gallery-item" aria-label="View photo 5">
+                <div class="photo"><span class="ph-num" aria-hidden="true">05</span><img src="Photo Hazims 5.jpg" alt="Gallery photo 5" loading="lazy"></div>
+            </button>
+
+            <button type="button" class="gallery-item" aria-label="View photo 6">
+                <div class="photo"><span class="ph-num" aria-hidden="true">06</span><img src="Photo Hazims 6.jpg" alt="Gallery photo 6" loading="lazy"></div>
+            </button>
+
+        </div>
+
+        <div class="gallery-footer">
+            <div class="gallery-count" id="galleryCount">01 / 06</div>
+            <div class="dots" id="galleryDots" aria-hidden="true"></div>
+        </div>
+
+        <!-- Put your video next to this file and name it my-video.mp4 -->
+        <div class="video-block">
+            <h3>My video</h3>
+            <video id="galleryVideo" controls preload="metadata" playsinline src="Vid Hazim.mp4"></video>
+            <p class="media-note" hidden>A first semester filled with laughter, friendship, and memories that will last a lifetime. Missing you, Ithisyaam. You'll always be part of our story.</p>
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container footer-inner">
+        <div>
+            <div>© 2026 Keith Laurence. All rights reserved.</div>
+            <div>This website is developed to fulfill the requirement of IMD318</div>
+        </div>
+        <a href="#top" id="backTop">Back to top ↑</a>
+    </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
+    <figure>
+        <img id="lightboxImg" alt="">
+    </figure>
+</dialog>
+
+<script src="script.js"></script>
+
+</body>
+</html>

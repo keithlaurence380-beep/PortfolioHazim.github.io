@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Muhammad Hazim Bin Ramlee, Diploma in Information Management student at UiTM Sarawak. Faculty of Information Science.">
+<meta name="theme-color" content="#171B36">
+
+<title>Contact | Muhammad Hazim bin Ramlee</title>
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23171B36'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='32' font-weight='700' text-anchor='middle' fill='%23A7A9B4'%3EHR%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,500;1,600&display=swap" rel="stylesheet">
+
+<script>document.documentElement.classList.add('js');</script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- NAVIGATION BAR -->
+
+<header id="top">
+    <div class="clock-bar">Kuala Lumpur: <time id="klClock">loading...</time></div>
+    <div class="container">
+        <nav aria-label="Main navigation">
+
+            <a href="index.html" class="logo" aria-label="Muhammad Hazim Bin Ramlee, home">
+                <span class="logo-mark">HR</span>
+                <span>Muhammad Hazim Bin Ramlee</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="achievements.html">Achievements</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="contact-nav active" aria-current="page">Contact</a></li>
+            </ul>
+
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+
+<section id="contact" class="page active alt">
+
+    <div class="container">
+
+        <div class="contact-card reveal">
+
+            <div class="section-tag">06 / Contact</div>
+
+            <h2 class="section-title">Let's <em>connect.</em></h2>
+
+            <p class="section-intro">
+                Have a question, an opportunity or simply want to connect?
+                Feel free to reach out. I'd be happy to hear from you.
+            </p>
+
+            <div class="contact-actions">
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=2024666924@student.uitm.edu.my" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Send me an email <span aria-hidden="true">↗</span></a>
+                <button type="button" class="btn btn-ghost" id="copyEmail" data-email="2024666924@student.uitm.edu.my">Copy email</button>
+            </div>
+
+            <div class="contact-links">
+                <!-- Replace the number below with the real phone number -->
+                <button type="button" id="copyPhone" data-phone="+60 14-300 4194">Copy phone number</button>
+                <a href="https://www.instagram.com/hazimmofficial/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container footer-inner">
+        <div>
+            <div>© 2026 Keith Laurence. All rights reserved.</div>
+            <div>This website is developed to fulfill the requirement of IMD318</div>
+        </div>
+        <a href="#top" id="backTop">Back to top ↑</a>
+    </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
